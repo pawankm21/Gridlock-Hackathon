@@ -1,0 +1,99 @@
+# ─────────────────────────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+pip-wheel-metadata/
+
+# ─────────────────────────────────────────────────────────────
+# Virtual Environment
+# ─────────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ─────────────────────────────────────────────────────────────
+# Jupyter Notebook
+# ─────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# ─────────────────────────────────────────────────────────────
+# ML Model Artifacts
+# ─────────────────────────────────────────────────────────────
+catboost_info/
+mlruns/
+*.pkl
+*.joblib
+*.model
+*.h5
+*.pt
+*.pth
+lightgbm_model*
+xgboost_model*
+
+# ─────────────────────────────────────────────────────────────
+# Generated Outputs
+# ─────────────────────────────────────────────────────────────
+outputs/plots/
+# Keep submission.csv — uncomment below to exclude it too
+# outputs/submission.csv
+
+# ─────────────────────────────────────────────────────────────
+# macOS
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ─────────────────────────────────────────────────────────────
+# IDEs & Editors
+# ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyproject
+.ropeproject
+
+# ─────────────────────────────────────────────────────────────
+# Data Files (large raw datasets — kept in dataset/ intentionally)
+# Uncomment if you want to exclude CSVs from git
+# ─────────────────────────────────────────────────────────────
+# dataset/*.csv
+
+# ─────────────────────────────────────────────────────────────
+# Misc
+# ─────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+.cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
